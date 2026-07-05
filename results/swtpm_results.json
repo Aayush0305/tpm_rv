@@ -1,0 +1,77 @@
+{
+  "source": "swtpm",
+  "device": "localhost-socket",
+  "timestamp": "2026-06-06T12:39:39",
+  "results": [
+    {
+      "name": "Startup (SU_CLEAR)",
+      "ok": true,
+      "n": 1,
+      "mean_ms": 10.0,
+      "min_ms": 10.0,
+      "max_ms": 10.0,
+      "median_ms": 10.0,
+      "stdev_ms": 0.0
+    },
+    {
+      "name": "GetRandom 32B",
+      "ok": true,
+      "n": 20,
+      "mean_ms": 6.9,
+      "min_ms": 6.0,
+      "max_ms": 9.0,
+      "median_ms": 7.0,
+      "stdev_ms": 0.85
+    },
+    {
+      "name": "GetRandom 64B",
+      "ok": true,
+      "n": 20,
+      "mean_ms": 6.9,
+      "min_ms": 6.0,
+      "max_ms": 8.0,
+      "median_ms": 7.0,
+      "stdev_ms": 0.79
+    },
+    {
+      "name": "Hash SHA-256 (64B data)",
+      "ok": true,
+      "n": 10,
+      "mean_ms": 7.4,
+      "min_ms": 7.0,
+      "max_ms": 9.0,
+      "median_ms": 7.0,
+      "stdev_ms": 0.7
+    },
+    {
+      "name": "PCR_Read SHA-256 PCR0",
+      "ok": true,
+      "n": 20,
+      "mean_ms": 7.4,
+      "min_ms": 6.0,
+      "max_ms": 9.0,
+      "median_ms": 7.0,
+      "stdev_ms": 0.75
+    },
+    {
+      "name": "PCR_Extend SHA-256 PCR16",
+      "ok": true,
+      "n": 10,
+      "mean_ms": 7.1,
+      "min_ms": 6.0,
+      "max_ms": 9.0,
+      "median_ms": 7.0,
+      "stdev_ms": 0.74
+    },
+    {
+      "name": "CreatePrimary RSA-2048",
+      "ok": true,
+      "n": 10,
+      "mean_ms": 7.0,
+      "min_ms": 6.0,
+      "max_ms": 8.0,
+      "median_ms": 7.0,
+      "stdev_ms": 0.47
+    }
+  ]
+}

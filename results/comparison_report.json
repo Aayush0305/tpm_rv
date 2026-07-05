@@ -1,0 +1,311 @@
+{
+  "firmware_measured": {
+    "Startup (SU_CLEAR)": {
+      "name": "Startup (SU_CLEAR)",
+      "ok": true,
+      "n": 1,
+      "mean_ms": 2.85,
+      "min_ms": 2.85,
+      "max_ms": 2.85,
+      "median_ms": 2.85,
+      "stdev_ms": 0.0
+    },
+    "GetRandom 32B": {
+      "name": "GetRandom 32B",
+      "ok": true,
+      "n": 20,
+      "min_ms": 0.3,
+      "max_ms": 0.38,
+      "mean_ms": 0.32,
+      "median_ms": 0.32,
+      "stdev_ms": 0.02
+    },
+    "GetRandom 64B": {
+      "name": "GetRandom 64B",
+      "ok": true,
+      "n": 20,
+      "min_ms": 0.31,
+      "max_ms": 0.38,
+      "mean_ms": 0.36,
+      "median_ms": 0.36,
+      "stdev_ms": 0.02
+    },
+    "Hash SHA-256 (64B data)": {
+      "name": "Hash SHA-256 (64B data)",
+      "ok": true,
+      "n": 10,
+      "min_ms": 0.8,
+      "max_ms": 0.88,
+      "mean_ms": 0.83,
+      "median_ms": 0.83,
+      "stdev_ms": 0.02
+    },
+    "Hash SHA-256 (1KB data)": {
+      "name": "Hash SHA-256 (1KB data)",
+      "ok": true,
+      "n": 10,
+      "min_ms": 8.27,
+      "max_ms": 8.69,
+      "mean_ms": 8.48,
+      "median_ms": 8.5,
+      "stdev_ms": 0.12
+    },
+    "PCR_Read SHA-256 PCR0": {
+      "name": "PCR_Read SHA-256 PCR0",
+      "ok": true,
+      "n": 20,
+      "min_ms": 0.3,
+      "max_ms": 0.68,
+      "mean_ms": 0.35,
+      "median_ms": 0.31,
+      "stdev_ms": 0.1
+    },
+    "PCR_Extend SHA-256 PCR16": {
+      "name": "PCR_Extend SHA-256 PCR16",
+      "ok": true,
+      "n": 10,
+      "min_ms": 0.63,
+      "max_ms": 0.72,
+      "mean_ms": 0.66,
+      "median_ms": 0.64,
+      "stdev_ms": 0.03
+    },
+    "CreatePrimary RSA-2048": {
+      "name": "CreatePrimary RSA-2048",
+      "ok": true,
+      "n": 1,
+      "min_ms": 1175.89,
+      "max_ms": 1175.89,
+      "mean_ms": 1175.89,
+      "median_ms": 1175.89,
+      "stdev_ms": 0.0
+    }
+  },
+  "swtpm_measured": {
+    "Startup (SU_CLEAR)": {
+      "name": "Startup (SU_CLEAR)",
+      "ok": true,
+      "n": 1,
+      "mean_ms": 37.02,
+      "min_ms": 37.02,
+      "max_ms": 37.02,
+      "median_ms": 37.02,
+      "stdev_ms": 0.0
+    },
+    "GetRandom 32B": {
+      "name": "GetRandom 32B",
+      "ok": true,
+      "n": 20,
+      "mean_ms": 34.61,
+      "min_ms": 32.23,
+      "max_ms": 37.74,
+      "median_ms": 34.16,
+      "stdev_ms": 1.44
+    },
+    "GetRandom 64B": {
+      "name": "GetRandom 64B",
+      "ok": true,
+      "n": 20,
+      "mean_ms": 34.31,
+      "min_ms": 32.49,
+      "max_ms": 36.52,
+      "median_ms": 34.02,
+      "stdev_ms": 1.32
+    },
+    "Hash SHA-256 (64B data)": {
+      "name": "Hash SHA-256 (64B data)",
+      "ok": true,
+      "n": 10,
+      "mean_ms": 33.94,
+      "min_ms": 32.85,
+      "max_ms": 35.99,
+      "median_ms": 33.83,
+      "stdev_ms": 0.86
+    },
+    "PCR_Read SHA-256 PCR0": {
+      "name": "PCR_Read SHA-256 PCR0",
+      "ok": true,
+      "n": 20,
+      "mean_ms": 34.22,
+      "min_ms": 32.39,
+      "max_ms": 36.33,
+      "median_ms": 34.19,
+      "stdev_ms": 1.19
+    },
+    "PCR_Extend SHA-256 PCR16": {
+      "name": "PCR_Extend SHA-256 PCR16",
+      "ok": true,
+      "n": 10,
+      "mean_ms": 33.87,
+      "min_ms": 31.89,
+      "max_ms": 36.02,
+      "median_ms": 33.81,
+      "stdev_ms": 1.43
+    },
+    "CreatePrimary RSA-2048": {
+      "name": "CreatePrimary RSA-2048",
+      "ok": true,
+      "n": 5,
+      "mean_ms": 34.39,
+      "min_ms": 32.88,
+      "max_ms": 35.45,
+      "median_ms": 34.72,
+      "stdev_ms": 0.96
+    }
+  },
+  "hw_reference": {
+    "Infineon SLB9670\n(dTPM, SPI)": {
+      "Startup (SU_CLEAR)": [
+        120,
+        250
+      ],
+      "SelfTest (full)": [
+        1200,
+        1800
+      ],
+      "GetRandom 32B": [
+        5,
+        20
+      ],
+      "GetRandom 64B": [
+        5,
+        22
+      ],
+      "Hash SHA-256 (64B data)": [
+        3,
+        12
+      ],
+      "PCR_Read SHA-256 PCR0": [
+        5,
+        15
+      ],
+      "PCR_Extend SHA-256 PCR16": [
+        8,
+        25
+      ],
+      "CreatePrimary ECC P-256": [
+        150,
+        300
+      ],
+      "CreatePrimary RSA-2048": [
+        1200,
+        2200
+      ]
+    },
+    "STMicro ST33KTPM\n(dTPM, SPI)": {
+      "Startup (SU_CLEAR)": [
+        80,
+        180
+      ],
+      "SelfTest (full)": [
+        800,
+        1500
+      ],
+      "GetRandom 32B": [
+        4,
+        18
+      ],
+      "GetRandom 64B": [
+        4,
+        20
+      ],
+      "Hash SHA-256 (64B data)": [
+        3,
+        10
+      ],
+      "PCR_Read SHA-256 PCR0": [
+        4,
+        14
+      ],
+      "PCR_Extend SHA-256 PCR16": [
+        6,
+        20
+      ],
+      "CreatePrimary ECC P-256": [
+        120,
+        250
+      ],
+      "CreatePrimary RSA-2048": [
+        900,
+        1800
+      ]
+    },
+    "Intel PTT\n(fTPM, CPU-integrated)": {
+      "Startup (SU_CLEAR)": [
+        10,
+        40
+      ],
+      "SelfTest (full)": [
+        200,
+        500
+      ],
+      "GetRandom 32B": [
+        1,
+        5
+      ],
+      "GetRandom 64B": [
+        1,
+        6
+      ],
+      "Hash SHA-256 (64B data)": [
+        1,
+        4
+      ],
+      "PCR_Read SHA-256 PCR0": [
+        2,
+        8
+      ],
+      "PCR_Extend SHA-256 PCR16": [
+        2,
+        10
+      ],
+      "CreatePrimary ECC P-256": [
+        50,
+        150
+      ],
+      "CreatePrimary RSA-2048": [
+        400,
+        900
+      ]
+    },
+    "swtpm/libtpms\n(software, x86)\n[measured on your machine]": {
+      "Startup (SU_CLEAR)": [
+        0.5,
+        3
+      ],
+      "SelfTest (full)": [
+        5,
+        50
+      ],
+      "GetRandom 32B": [
+        0.1,
+        1
+      ],
+      "GetRandom 64B": [
+        0.1,
+        1
+      ],
+      "Hash SHA-256 (64B data)": [
+        0.1,
+        0.8
+      ],
+      "PCR_Read SHA-256 PCR0": [
+        0.2,
+        1.5
+      ],
+      "PCR_Extend SHA-256 PCR16": [
+        0.3,
+        2
+      ],
+      "CreatePrimary ECC P-256": [
+        1,
+        8
+      ],
+      "CreatePrimary RSA-2048": [
+        8,
+        80
+      ]
+    }
+  },
+  "timestamp": "2026-06-05T22:04:58"
+}

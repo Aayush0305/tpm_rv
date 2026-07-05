@@ -1,0 +1,87 @@
+{
+  "source": "bare_metal_uart_tpm",
+  "device": "/dev/pts/1",
+  "timestamp": "2026-06-05T14:57:27",
+  "results": [
+    {
+      "name": "Startup (SU_CLEAR)",
+      "ok": true,
+      "n": 1,
+      "mean_ms": 2.85,
+      "min_ms": 2.85,
+      "max_ms": 2.85,
+      "median_ms": 2.85,
+      "stdev_ms": 0.0
+    },
+    {
+      "name": "GetRandom 32B",
+      "ok": true,
+      "n": 20,
+      "min_ms": 0.3,
+      "max_ms": 0.38,
+      "mean_ms": 0.32,
+      "median_ms": 0.32,
+      "stdev_ms": 0.02
+    },
+    {
+      "name": "GetRandom 64B",
+      "ok": true,
+      "n": 20,
+      "min_ms": 0.31,
+      "max_ms": 0.38,
+      "mean_ms": 0.36,
+      "median_ms": 0.36,
+      "stdev_ms": 0.02
+    },
+    {
+      "name": "Hash SHA-256 (64B data)",
+      "ok": true,
+      "n": 10,
+      "min_ms": 0.8,
+      "max_ms": 0.88,
+      "mean_ms": 0.83,
+      "median_ms": 0.83,
+      "stdev_ms": 0.02
+    },
+    {
+      "name": "Hash SHA-256 (1KB data)",
+      "ok": true,
+      "n": 10,
+      "min_ms": 8.27,
+      "max_ms": 8.69,
+      "mean_ms": 8.48,
+      "median_ms": 8.5,
+      "stdev_ms": 0.12
+    },
+    {
+      "name": "PCR_Read SHA-256 PCR0",
+      "ok": true,
+      "n": 20,
+      "min_ms": 0.3,
+      "max_ms": 0.68,
+      "mean_ms": 0.35,
+      "median_ms": 0.31,
+      "stdev_ms": 0.1
+    },
+    {
+      "name": "PCR_Extend SHA-256 PCR16",
+      "ok": true,
+      "n": 10,
+      "min_ms": 0.63,
+      "max_ms": 0.72,
+      "mean_ms": 0.66,
+      "median_ms": 0.64,
+      "stdev_ms": 0.03
+    },
+    {
+      "name": "CreatePrimary RSA-2048",
+      "ok": true,
+      "n": 1,
+      "min_ms": 1175.89,
+      "max_ms": 1175.89,
+      "mean_ms": 1175.89,
+      "median_ms": 1175.89,
+      "stdev_ms": 0.0
+    }
+  ]
+}
